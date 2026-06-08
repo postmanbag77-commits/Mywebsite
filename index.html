@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jabbar Pallipadath | Portfolio</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #1f4068, #162447);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            color: #fff;
+        }
+        .card {
+            background: #1b1a17;
+            padding: 35px;
+            border-radius: 25px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+            text-align: center;
+            max-width: 450px;
+            width: 90%;
+            border: 1px solid #ff007f;
+        }
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ff007f;
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #ff007f;
+            font-size: 26px;
+            margin: 0 0 10px 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        h2 {
+            color: #00f5ff;
+            font-size: 18px;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+        .info-box {
+            background: #22211f;
+            padding: 15px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            text-align: left;
+        }
+        .info-box p {
+            margin: 8px 0;
+            font-size: 16px;
+            color: #ccc;
+        }
+        .btn {
+            background: linear-gradient(45deg, #ff007f, #7928ca);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-size: 16px;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(255, 0, 127, 0.4);
+            transition: 0.3s;
+            width: 100%;
+        }
+        .btn:hover {
+            transform: scale(1.03);
+            box-shadow: 0 8px 20px rgba(255, 0, 127, 0.6);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Profile" class="profile-img">
+        
+        <h1>jabbar pallipadath</h1>
+        <h2>Web Developer & Termux Expert</h2>
+        
+        <div class="info-box">
+            <p><strong>📍 സ്ഥലം:</strong> കേരളം, ഇന്ത്യ</p>
+            <p><strong>💻 സ്കില്ലുകൾ:</strong> HTML, CSS, JavaScript, Termux</p>
+            <p><strong>🚀 ലക്ഷ്യം:</strong> ഒരു പ്രൊфессионаൽ ഡെവലപ്പർ ആകുക</p>
+        </div>
+        
+        <button class="btn" onclick="contactMe()">എന്നെ ബന്ധപ്പെടൂ!</button>
+    </div>
+
+    <script>
+        function contactMe() {
+            alert("ക്ലിക്ക് ചെയ്തതിന് നന്ദി ജബ്ബാർ മച്ചാ! 🔥");
+        }
+    </script>
+
+</body>
+</html>
